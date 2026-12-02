@@ -1,0 +1,7 @@
+name: honeypot-mio
+
+services:
+  honeypot:
+    build: .
+    ports:
+      - "8083:80" # Puerto de mi PC : puerto dentro del contenedor
